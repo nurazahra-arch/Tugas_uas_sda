@@ -19,8 +19,7 @@ Zahratunnida Ayudi (1251420032)
 
 
 
-Program ini dibangun menggunakan Python dan mendukung beberapa operasi dasar pengelolaan folder:
-
+  Program ini dibangun menggunakan Python dan mendukung beberapa operasi dasar pengelolaan folder:
 Inisialisasi Root: Membuat folder utama sebagai titik awal direktori.
 
 Tambah Sub-folder (insert_subfolder): Menambahkan folder baru di dalam folder induk tertentu, lengkap dengan pengecekan agar tidak ada nama ganda di dalam induk yang sama.
@@ -35,8 +34,7 @@ Tampilan Hierarki: Menampilkan seluruh susunan folder secara rapi dan berjenjang
 
 Traversal (Penelusuran Pohon): Mendukung tiga metode penelusuran: Preorder, Inorder (anak pertama → node → sisa anak), dan Postorder.
 
-🌳 Contoh Struktur Folder
-
+  Contoh Struktur Folder
 Saat dijalankan, program mensimulasikan struktur direktori seperti ini:
 
 Folder Utama (Root) [/Folder Utama]
@@ -47,40 +45,15 @@ Folder Utama (Root) [/Folder Utama]
 ├── Administrasi (Child / Leaf) [/Folder Utama/Administrasi]
 └── Pribadi (Child / Leaf) [/Folder Utama/Pribadi]
 
-Hasil Traversal:
-
+  Hasil Traversal:
 Preorder: ['Folder Utama', 'Akademik', 'Tugas', 'Materi', 'Penelitian', 'Administrasi', 'Pribadi']
 
 Inorder: ['Tugas', 'Akademik', 'Materi', 'Folder Utama', 'Penelitian', 'Administrasi', 'Pribadi']
 
 Postorder: ['Tugas', 'Materi', 'Akademik', 'Penelitian', 'Administrasi', 'Pribadi', 'Folder Utama']
 
-🛠️ Teknologi & Persyaratan
 
-Bahasa: Python 3.x
-
-Library Bawaan: datetime (mencatat waktu pembuatan folder) dan re (validasi nama folder).
-
-Tidak perlu install library tambahan.
-
-🚀 Cara Menjalankan Program
-
-Clone repository ini:
-
-git clone https://github.com/username/nama-repository.git
-
-Masuk ke folder proyek:
-
-cd nama-repository
-
-Jalankan file Python:
-
-python main.py
-
-(Sesuaikan main.py dengan nama file Python di repository kamu).
-
-Gambaran Performa (Big-O):
-
+  Gambaran Performa (Big-O):
 Kalau jumlah total folder adalah $n$, tinggi pohon adalah $h$, dan panjang nama folder adalah $m$:
 
 Buat Root & Validasi Nama: Waktu $O(m)$, Memori $O(1)$
@@ -91,8 +64,7 @@ Tambah Sub-folder: Waktu $O(n)$, Memori $O(h)$
 
 Tampilan Hierarki & Traversal: Waktu $O(n)$, Memori $O(n)$
 
-Rencana Pengembangan Selanjutnya:
-
+  Rencana Pengembangan Selanjutnya:
 Menambahkan Dictionary (Hash Map) sebagai indeks supaya pencarian folder bisa jauh lebih cepat, dari $O(n)$ menjadi $O(1)$ rata-rata.
 
 Mengubah penelusuran rekursif menjadi iteratif menggunakan Stack agar aman saat menangani struktur folder yang sangat dalam.
